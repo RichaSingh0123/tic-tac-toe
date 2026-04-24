@@ -1,5 +1,5 @@
 
-public class TicTacToe {
+public class TicTacToe5 {
 
     static char[][] board = {
         {'-', '-', '-'},
